@@ -1,0 +1,7 @@
+bin/
+__pycache__/
+*.pyc
+.DS_Store
+results/SUMMARY.md
+results/nccl_debug.*.txt
+*.tgz

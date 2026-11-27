@@ -1,0 +1,10 @@
+test,src,dst,bytes,gbps
+peer_access,0,1,0,0
+peer_copy_one_way,0,1,268435456,11.391
+peer_copy_both_ways,0,1,268435456,18.974
+peer_access,1,0,0,0
+peer_copy_one_way,1,0,268435456,11.468
+pinned_h2d,host,0,268435456,12.338
+pinned_d2h,0,host,268435456,13.098
+pinned_h2d,host,1,268435456,12.322
+pinned_d2h,1,host,268435456,13.098

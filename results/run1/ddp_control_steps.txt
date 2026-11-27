@@ -1,0 +1,9 @@
+Control runs (step_ms; tokens fields cut off in the printout). Two repeats of the same cell.
+label               rep_a    rep_b
+single_rep          112.82   114.21
+two_indep           113.11   114.46    (2 GPUs, 2 processes, no gradient sync)
+ddp_bucket25_rep    138.94   140.2
+single_accum4_rep   399.52   403.8
+two_indep_accum4    403.24   409.53
+ddp_accum4_rep      444.66   452.97
+GPU clocks after runs: 1590/1590 MHz (one read 1215 MHz on GPU1), 37-39 W of 70 W, 61-67 C, no throttle reasons active
